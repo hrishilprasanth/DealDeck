@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Local Offers Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🛍️ Local Offers Finder</h1>
+        <div class="user-section">
+            <span id="user-greeting">Welcome! </span>
+            <button id="login-btn" onclick="goToLogin()">Login/Signup</button>
+            <button id="logout-btn" style="display:none;" onclick="logout()">Logout</button>
+            <button id="manager-btn" onclick="goToManager()">Store Manager</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- District/Locality Selection -->
+        <div class="filters">
+            <h2>Find Offers Near You</h2>
+            
+            <div class="select-group">
+                <label>District:</label>
+                <select id="district">
+                    <option value="">Select District</option>
+                    <option value="Kasaragod">Kasaragod</option>
+                    <option value="Kannur">Kannur</option>
+                    <option value="Wayanad">Wayanad</option>
+                    <option value="Kozhikode">Kozhikode</option>
+                </select>
+            </div>
+
+            <div class="select-group">
+                <label>Locality:</label>
+                <select id="locality">
+                    <option value="">Select Locality</option>
+                </select>
+            </div>
+
+            <div class="category-buttons">
+                <button class="cat-btn active" onclick="showCategory('supermarket')">
+                    🛒 Supermarkets
+                </button>
+                <button class="cat-btn" onclick="showCategory('fashion')">
+                    👗 Fashion Stores
+                </button>
+            </div>
+        </div>
+
+        <!-- Stores Display -->
+        <div id="stores-container">
+            <div class="welcome-message">
+                <h3>Select your district and locality to see offers!</h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
